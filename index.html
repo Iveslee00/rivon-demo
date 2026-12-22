@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="theme-color" content="#fbf7f2">
+  <title>RIVON 禮坊｜AI 送禮顧問體驗</title>
+  <link rel="preconnect" href="https://bot.flouriant.com">
+  <link rel="preconnect" href="https://cdn-general.cybassets.com">
+  <style>
+    * {box-sizing:border-box}
+    body {margin:0;background:#fbf7f2;color:#553d31;font:16px/1.6 "PingFang TC","Microsoft JhengHei",sans-serif}
+    main {width:min(91%,1250px);margin:auto;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:22px 0 max(36px,5vh)}
+    header {display:flex;align-items:center;height:64px;margin:0 2px 14px;gap:21px}
+    .brand {width:202px;height:auto;object-fit:contain;margin-inline:-31px -22px;mix-blend-mode:multiply}
+    h1 {margin:0;padding-left:22px;border-left:1px solid #cebfae;font-size:16px;letter-spacing:.14em;font-weight:500}
+    .demo {margin-left:auto;font-size:11px;letter-spacing:.24em;color:#826446}
+    .stage {display:grid;grid-template-columns:55fr 45fr;height:clamp(510px,calc(100dvh - 150px),780px);border-radius:24px;box-shadow:0 15px 55px #66422c10,0 0 0 1px #70491b13;background:#fffdfa;overflow:hidden}
+    .cover {height:100%;width:100%;object-fit:cover;object-position:55% 50%;min-width:0;min-height:0;background:#f7dfd5}
+    .chat {position:relative;min-height:0;min-width:0}
+    details[open] > iframe{position:absolute;inset:0!important}
+    details[open],iframe {display:block;width:100%;height:100%;border:0}
+    details:not([open]):focus {outline:none}
+    details:not([open]) {position:fixed;right:18px;bottom:18px;z-index:3;max-width:calc(100vw - 32px)}
+    summary {display:flex;align-items:center;gap:10px;list-style:none;cursor:pointer}
+    summary::-webkit-details-marker {display:none}
+    details[open] summary,details[open] + .intro {display:none!important}
+    [data-launcher-guidance]{position:relative;border-radius:14px;background:white;max-width:220px;padding:10px 15px;color:#896d52;box-shadow:0 3px 20px #40240d17;font-size:14px}
+    [data-guidance-dismiss]{border:0;background:none;position:absolute;top:0;right:1px;cursor:pointer}
+    [data-launcher-button]{display:grid;place-items:center;overflow:hidden;border-radius:50%;width:58px;height:58px;background:#896d52;box-shadow:0 6px 20px #40240d21}
+    [data-launcher-button] img{width:100%;height:100%;object-fit:contain}
+    .intro {position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:24px}
+    .intro strong {font:500 clamp(28px,2.7vw,42px)/1.48 "Songti TC","Noto Serif TC",serif;letter-spacing:.04em}
+    .intro p {margin:12px 0 28px;color:#785f51;font-size:15px}
+    #start {font:inherit;border:0;cursor:pointer;background:#79543e;color:white;border-radius:32px;padding:12px 26px}
+    #start:hover {background:#603f2a}
+    :focus-visible {outline:3px solid #95572f;outline-offset:3px}
+    @media(max-width:900px){
+      .stage {grid-template-columns:43fr 57fr}
+      main{width:95%}
+    }
+    @media(max-width:730px){
+      main{width:100%;min-height:0;height:100dvh;padding:0;justify-content:flex-start}
+      header{margin:0 16px;flex:0 0 64px;gap:10px}
+      .brand{width:136px;height:auto;margin-inline:-20px -15px}
+      h1{font-size:14px;padding-left:11px;letter-spacing:.07em}
+      .demo{font-size:10px;letter-spacing:.12em}
+      .stage{display:flex;flex-direction:column;flex:1;min-height:0;border-radius:0;box-shadow:none}
+      .cover{height:43%;object-position:center 54%}
+      .stage:has(details[open]) .cover{display:none}
+      .chat{flex:1}
+      .intro{padding:12px 10px 78px}
+      .intro p{margin:6px 0 15px;font-size:14px}
+    }
+    @media(max-width:730px) and (max-height:565px){.cover{display:none}header{flex-basis:44px}}
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <img class="brand" alt="RIVON 禮坊" src="https://cdn-general.cybassets.com/media/W1siZiIsIjE0ODc2L2F0dGFjaGVkX3Bob3Rvcy8xNjc2OTQ5NjcyXzAyMjHlt6XkvZzljYDln58gMS0xMDAuanBnLmpwZWciXV0.jpeg?sha=354fde27512628e9">
+      <h1>AI 送禮顧問</h1><span class="demo">DEMO</span>
+    </header>
+    <div class="stage">
+      <img class="cover" src="https://cdn-general.cybassets.com/media/W1siZiIsIjE0ODc2L3Byb2R1Y3RzLzcxNTEwODAwLzE3ODczMDgyNDFfODI3OGU5YmU3NjNlNDU0OTM3YzcuanBlZyJdLFsicCIsInRodW1iIiwiMjA0OHgyMDQ4Il1d.jpeg?sha=b151d81b3d4bd397" alt="禮坊法式午茶綜合禮盒與花形餅乾" fetchpriority="high">
+      <div class="chat">
+        <details open data-chat-launcher data-launcher-position="bottom-right" data-launcher-messages='["這份禮想送給誰？我陪您挑。","想把中式大餅和西餅裝一盒？","彌月試吃，我帶您看申請方式。","告訴我預算，幫您挑三款禮盒。","送給不同客戶，怎麼分送？"]'>
+          <summary aria-label="打開禮坊聊天室">
+            <span data-launcher-guidance>
+              <button type="button" data-guidance-dismiss aria-label="隱藏引導文字">×</button>
+              <span data-guidance-text>這份禮想送給誰？我陪您挑。</span>
+            </span>
+            <span data-launcher-button><img alt="" src="https://media-cdn.omnichat.ai/upload/photos/user-upload-photo/b3baf7e2-0bd0-40b4-847c-bdcc42467487-94cf0f0ff5164c7dbfb2f5f73468a229.png"></span>
+          </summary>
+          <iframe title="禮坊 AI 送禮顧問" src="https://bot.flouriant.com/embed/9523b7ba-8827-48e1-8182-86285d3324a4" allow="fullscreen" allowfullscreen referrerpolicy="no-referrer"></iframe>
+        </details>
+        <div class="intro">
+          <strong>今天，想送禮給誰？</strong>
+          <p>說說場合和預算，我陪您挑一份合適的禮。</p>
+          <button type="button" id="start">和送禮顧問聊聊　→</button>
+        </div>
+      </div>
+    </div>
+  </main>
+  <script>
+    const chat = document.querySelector('details');
+    document.querySelector('#start').addEventListener('click', () => {
+      chat.open = true;
+      chat.querySelector('iframe').focus();
+    });
+  </script>
+  <script src="https://bot.flouriant.com/launcher.js" async></script>
+</body>
+</html>
