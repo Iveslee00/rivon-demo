@@ -15,7 +15,8 @@
     header {display:flex;align-items:center;height:64px;margin:0 2px 14px;gap:21px}
     .brand {width:202px;height:auto;object-fit:contain;margin-inline:-31px -22px;mix-blend-mode:multiply}
     h1 {margin:0;padding-left:22px;border-left:1px solid #cebfae;font-size:16px;letter-spacing:.14em;font-weight:500}
-    .demo {margin-left:auto;font-size:11px;letter-spacing:.24em;color:#826446}
+    .demo {margin-left:auto;font-size:14px;letter-spacing:.06em;color:#826446;text-decoration:none;padding-block:10px}
+    .demo:hover {text-decoration:underline;text-underline-offset:4px}
     .stage {display:grid;grid-template-columns:55fr 45fr;height:clamp(510px,calc(100dvh - 150px),780px);border-radius:24px;box-shadow:0 15px 55px #66422c10,0 0 0 1px #70491b13;background:#fffdfa;overflow:hidden}
     .cover {height:100%;width:100%;object-fit:cover;object-position:55% 50%;min-width:0;min-height:0;background:#f7dfd5}
     .chat {position:relative;min-height:0;min-width:0}
@@ -32,10 +33,7 @@
     details[open][data-host-close="true"] summary {display:none!important}
     details[open] .close {display:grid;place-items:center;width:44px;height:44px;margin-left:auto;font-size:24px}
     details[open]:not([data-host-close="true"]) iframe {top:44px!important;height:calc(100% - 44px)}
-    details [data-launcher-guidance] {display:none}
-    @media(hover:hover){
-      details:not([open]) summary:is(:hover,:focus-visible) [data-launcher-guidance]:not([hidden]) {display:block}
-    }
+    details[open] [data-launcher-guidance] {display:none!important}
     [data-launcher-guidance]{position:relative;border-radius:14px;background:white;max-width:220px;padding:10px 15px;color:#896d52;box-shadow:0 3px 20px #40240d17;font-size:14px}
     [data-guidance-dismiss]{border:0;background:none;position:absolute;top:0;right:1px;cursor:pointer}
     [data-launcher-button]{display:grid;place-items:center;overflow:hidden;border-radius:50%;width:58px;height:58px;background:#896d52;box-shadow:0 6px 20px #40240d21}
@@ -55,7 +53,7 @@
       header{margin:0 16px;flex:0 0 64px;gap:10px}
       .brand{width:136px;height:auto;margin-inline:-20px -15px}
       h1{font-size:14px;padding-left:11px;letter-spacing:.07em}
-      .demo{font-size:10px;letter-spacing:.12em}
+      .demo{font-size:12px;letter-spacing:0}
       .stage{display:flex;flex-direction:column;flex:1;min-height:0;border-radius:0;box-shadow:none}
       .cover{height:43%;object-position:center 54%}
       details[open]{inset:10px;max-width:none;width:auto;height:auto}
@@ -70,7 +68,7 @@
   <main>
     <header>
       <img class="brand" alt="RIVON 禮坊" src="https://cdn-general.cybassets.com/media/W1siZiIsIjE0ODc2L2F0dGFjaGVkX3Bob3Rvcy8xNjc2OTQ5NjcyXzAyMjHlt6XkvZzljYDln58gMS0xMDAuanBnLmpwZWciXV0.jpeg?sha=354fde27512628e9">
-      <h1>AI 送禮顧問</h1><span class="demo">DEMO</span>
+      <h1>AI 送禮顧問</h1><a class="demo" href="store.html">商城模擬 →</a>
     </header>
     <div class="stage">
       <img class="cover" src="https://cdn-general.cybassets.com/media/W1siZiIsIjE0ODc2L3Byb2R1Y3RzLzcxNTEwODAwLzE3ODczMDgyNDFfODI3OGU5YmU3NjNlNDU0OTM3YzcuanBlZyJdLFsicCIsInRodW1iIiwiMjA0OHgyMDQ4Il1d.jpeg?sha=b151d81b3d4bd397" alt="禮坊法式午茶綜合禮盒與花形餅乾" fetchpriority="high">
