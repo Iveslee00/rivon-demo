@@ -19,13 +19,23 @@
     .stage {display:grid;grid-template-columns:55fr 45fr;height:clamp(510px,calc(100dvh - 150px),780px);border-radius:24px;box-shadow:0 15px 55px #66422c10,0 0 0 1px #70491b13;background:#fffdfa;overflow:hidden}
     .cover {height:100%;width:100%;object-fit:cover;object-position:55% 50%;min-width:0;min-height:0;background:#f7dfd5}
     .chat {position:relative;min-height:0;min-width:0}
-    details[open] > iframe{position:absolute;inset:0!important}
-    details[open],iframe {display:block;width:100%;height:100%;border:0}
-    details:not([open]):focus {outline:none}
-    details:not([open]) {position:fixed;right:18px;bottom:18px;z-index:3;max-width:calc(100vw - 32px)}
+    details {position:fixed;right:16px;bottom:16px;z-index:3;max-width:calc(100vw - 32px)}
+    details[open] {width:400px;height:min(620px,calc(100dvh - 32px));overflow:hidden;border-radius:20px;background:#fffdfa;box-shadow:0 12px 44px #40240d33,0 0 0 1px #70491b1a}
+    details[open] + .intro {display:none}
+    @media(min-width:731px) and (min-height:600px){
+      details[open] {position:absolute;inset:0;margin:auto;max-width:calc(100% - 32px);max-height:calc(100% - 32px)}
+    }
+    details[open] iframe {position:absolute;inset:0!important;display:block;width:100%;height:100%;border:0}
     summary {display:flex;align-items:center;gap:10px;list-style:none;cursor:pointer}
     summary::-webkit-details-marker {display:none}
-    details[open] summary,details[open] + .intro {display:none!important}
+    details:not([open]) .close,details[open] summary [data-launcher-button],
+    details[open][data-host-close="true"] summary {display:none!important}
+    details[open] .close {display:grid;place-items:center;width:44px;height:44px;margin-left:auto;font-size:24px}
+    details[open]:not([data-host-close="true"]) iframe {top:44px!important;height:calc(100% - 44px)}
+    details [data-launcher-guidance] {display:none}
+    @media(hover:hover){
+      details:not([open]) summary:is(:hover,:focus-visible) [data-launcher-guidance]:not([hidden]) {display:block}
+    }
     [data-launcher-guidance]{position:relative;border-radius:14px;background:white;max-width:220px;padding:10px 15px;color:#896d52;box-shadow:0 3px 20px #40240d17;font-size:14px}
     [data-guidance-dismiss]{border:0;background:none;position:absolute;top:0;right:1px;cursor:pointer}
     [data-launcher-button]{display:grid;place-items:center;overflow:hidden;border-radius:50%;width:58px;height:58px;background:#896d52;box-shadow:0 6px 20px #40240d21}
@@ -48,7 +58,7 @@
       .demo{font-size:10px;letter-spacing:.12em}
       .stage{display:flex;flex-direction:column;flex:1;min-height:0;border-radius:0;box-shadow:none}
       .cover{height:43%;object-position:center 54%}
-      .stage:has(details[open]) .cover{display:none}
+      details[open]{inset:10px;max-width:none;width:auto;height:auto}
       .chat{flex:1}
       .intro{padding:12px 10px 78px}
       .intro p{margin:6px 0 15px;font-size:14px}
@@ -65,15 +75,16 @@
     <div class="stage">
       <img class="cover" src="https://cdn-general.cybassets.com/media/W1siZiIsIjE0ODc2L3Byb2R1Y3RzLzcxNTEwODAwLzE3ODczMDgyNDFfODI3OGU5YmU3NjNlNDU0OTM3YzcuanBlZyJdLFsicCIsInRodW1iIiwiMjA0OHgyMDQ4Il1d.jpeg?sha=b151d81b3d4bd397" alt="禮坊法式午茶綜合禮盒與花形餅乾" fetchpriority="high">
       <div class="chat">
-        <details open data-chat-launcher data-launcher-position="bottom-right" data-launcher-messages='["這份禮想送給誰？我陪您挑。","彌月試吃，我帶您看申請方式。","告訴我預算，幫您挑三款禮盒。","送給不同客戶，怎麼分送？"]'>
-          <summary aria-label="打開禮坊聊天室">
+        <details data-chat-launcher data-launcher-position="bottom-right" data-launcher-messages='["這份禮想送給誰？我陪您挑。","彌月試吃，我帶您看申請方式。","告訴我預算，幫您挑三款禮盒。","送給不同客戶，怎麼分送？"]'>
+          <summary aria-label="禮坊聊天室">
+            <span class="close" aria-hidden="true">×</span>
             <span data-launcher-guidance>
               <button type="button" data-guidance-dismiss aria-label="隱藏引導文字">×</button>
               <span data-guidance-text>這份禮想送給誰？我陪您挑。</span>
             </span>
             <span data-launcher-button><img alt="" src="https://media-cdn.omnichat.ai/upload/photos/user-upload-photo/b3baf7e2-0bd0-40b4-847c-bdcc42467487-94cf0f0ff5164c7dbfb2f5f73468a229.png"></span>
           </summary>
-          <iframe title="禮坊 AI 送禮顧問" src="https://bot-workbench.vercel.app/embed/9523b7ba-8827-48e1-8182-86285d3324a4" allow="fullscreen" allowfullscreen referrerpolicy="no-referrer"></iframe>
+          <iframe title="禮坊 AI 送禮顧問" src="https://bot-workbench.vercel.app/embed/9523b7ba-8827-48e1-8182-86285d3324a4" loading="lazy" allow="fullscreen" referrerpolicy="no-referrer"></iframe>
         </details>
         <div class="intro">
           <strong>今天，想送禮給誰？</strong>
