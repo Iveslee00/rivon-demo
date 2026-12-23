@@ -8,7 +8,7 @@
   <title>RIVON 禮坊｜商城導購模擬展示</title>
   <link rel="preconnect" href="https://cdn-general.cybassets.com">
   <link rel="preconnect" href="https://bot-workbench.vercel.app">
-  <link rel="stylesheet" href="store.css?v=clear-avatar">
+  <link rel="stylesheet" href="store.css?v=responsive-avatar">
   <script defer src="store.js"></script>
 </head>
 <body id="top">
@@ -196,7 +196,8 @@
     <input id="keyword" type="search" placeholder="輸入品名或分類" autocomplete="off">
     <div id="results" aria-live="polite"></div>
   </dialog>
-  <details data-chat-launcher data-chat-drawer data-launcher-position="bottom-right" data-launcher-messages='["這份禮想送給誰？我陪您挑。","彌月試吃，我帶您看申請方式。","告訴我預算，幫您挑三款禮盒。","送給不同客戶，怎麼分送？"]'>
+  <details data-chat-launcher data-chat-drawer data-launcher-position="bottom-right"
+    style="--launcher-desktop-size:100px;--launcher-mobile-size:80px;--launcher-desktop-image-size:var(--launcher-desktop-size);--launcher-mobile-image-size:var(--launcher-mobile-size);--launcher-desktop-right:16px;--launcher-desktop-bottom:16px;--launcher-mobile-right:16px;--launcher-mobile-bottom:16px" data-launcher-messages='["這份禮想送給誰？我陪您挑。","彌月試吃，我帶您看申請方式。","告訴我預算，幫您挑三款禮盒。","送給不同客戶，怎麼分送？"]'>
     <summary aria-label="禮坊聊天室">
       <span data-launcher-close aria-hidden="true">×</span>
       <span data-launcher-guidance>
@@ -206,7 +207,7 @@
       <span data-launcher-button>
         <picture>
           <source media="(prefers-reduced-motion: reduce)" srcset="https://bot-workbench.vercel.app/api/chat/9523b7ba-8827-48e1-8182-86285d3324a4/icon?still=1&amp;v=497bf8425354307c">
-          <img alt="" width="58" height="58" src="https://bot-workbench.vercel.app/api/chat/9523b7ba-8827-48e1-8182-86285d3324a4/icon?v=497bf8425354307c">
+          <img alt="" width="100" height="100" src="https://bot-workbench.vercel.app/api/chat/9523b7ba-8827-48e1-8182-86285d3324a4/icon?v=497bf8425354307c">
         </picture>
       </span>
     </summary>

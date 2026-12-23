@@ -36,9 +36,10 @@
     details[open] [data-launcher-guidance] {display:none!important}
     [data-launcher-guidance]{position:relative;border-radius:14px;background:white;max-width:220px;padding:10px 15px;color:#896d52;box-shadow:0 3px 20px #40240d17;font-size:14px}
     [data-guidance-dismiss]{border:0;background:none;position:absolute;top:0;right:1px;cursor:pointer}
-    [data-launcher-button]{display:grid;place-items:center;width:58px;height:58px}
+    [data-launcher-button]{display:grid;place-items:center;flex:none;width:var(--launcher-desktop-size);height:var(--launcher-desktop-size)}
+    @media(max-width:959px){[data-launcher-button]{width:var(--launcher-mobile-size);height:var(--launcher-mobile-size)}}
     [data-chat-launcher]:not([data-icon-transparent="false"]) [data-launcher-button]{background:transparent!important;box-shadow:none!important;animation:none!important}
-    [data-launcher-button] img{width:100%;height:100%;object-fit:contain}
+    [data-launcher-button] :is(picture,img){display:block;width:100%;height:100%;object-fit:contain}
     .intro {position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:24px}
     .intro strong {font:500 clamp(28px,2.7vw,42px)/1.48 "Songti TC","Noto Serif TC",serif;letter-spacing:.04em}
     .intro p {margin:12px 0 28px;color:#785f51;font-size:15px}
@@ -74,7 +75,8 @@
     <div class="stage">
       <img class="cover" src="https://cdn-general.cybassets.com/media/W1siZiIsIjE0ODc2L3Byb2R1Y3RzLzcxNTEwODAwLzE3ODczMDgyNDFfODI3OGU5YmU3NjNlNDU0OTM3YzcuanBlZyJdLFsicCIsInRodW1iIiwiMjA0OHgyMDQ4Il1d.jpeg?sha=b151d81b3d4bd397" alt="禮坊法式午茶綜合禮盒與花形餅乾" fetchpriority="high">
       <div class="chat">
-        <details data-chat-launcher data-launcher-position="bottom-right" data-launcher-messages='["這份禮想送給誰？我陪您挑。","彌月試吃，我帶您看申請方式。","告訴我預算，幫您挑三款禮盒。","送給不同客戶，怎麼分送？"]'>
+        <details data-chat-launcher data-launcher-position="bottom-right"
+          style="--launcher-desktop-size:100px;--launcher-mobile-size:80px;--launcher-desktop-image-size:var(--launcher-desktop-size);--launcher-mobile-image-size:var(--launcher-mobile-size);--launcher-desktop-right:16px;--launcher-desktop-bottom:16px;--launcher-mobile-right:16px;--launcher-mobile-bottom:16px" data-launcher-messages='["這份禮想送給誰？我陪您挑。","彌月試吃，我帶您看申請方式。","告訴我預算，幫您挑三款禮盒。","送給不同客戶，怎麼分送？"]'>
           <summary aria-label="禮坊聊天室">
             <span class="close" aria-hidden="true">×</span>
             <span data-launcher-guidance>
@@ -84,7 +86,7 @@
             <span data-launcher-button>
               <picture>
                 <source media="(prefers-reduced-motion: reduce)" srcset="https://bot-workbench.vercel.app/api/chat/9523b7ba-8827-48e1-8182-86285d3324a4/icon?still=1&amp;v=497bf8425354307c">
-                <img alt="" width="58" height="58" src="https://bot-workbench.vercel.app/api/chat/9523b7ba-8827-48e1-8182-86285d3324a4/icon?v=497bf8425354307c">
+                <img alt="" width="100" height="100" src="https://bot-workbench.vercel.app/api/chat/9523b7ba-8827-48e1-8182-86285d3324a4/icon?v=497bf8425354307c">
               </picture>
             </span>
           </summary>
