@@ -36,7 +36,8 @@
     details[open] [data-launcher-guidance] {display:none!important}
     [data-launcher-guidance]{position:relative;border-radius:14px;background:white;max-width:220px;padding:10px 15px;color:#896d52;box-shadow:0 3px 20px #40240d17;font-size:14px}
     [data-guidance-dismiss]{border:0;background:none;position:absolute;top:0;right:1px;cursor:pointer}
-    [data-launcher-button]{display:grid;place-items:center;overflow:hidden;border-radius:50%;width:58px;height:58px;background:#896d52;box-shadow:0 6px 20px #40240d21}
+    [data-launcher-button]{display:grid;place-items:center;width:58px;height:58px}
+    [data-chat-launcher]:not([data-icon-transparent="false"]) [data-launcher-button]{background:transparent!important;box-shadow:none!important;animation:none!important}
     [data-launcher-button] img{width:100%;height:100%;object-fit:contain}
     .intro {position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:24px}
     .intro strong {font:500 clamp(28px,2.7vw,42px)/1.48 "Songti TC","Noto Serif TC",serif;letter-spacing:.04em}
